@@ -1,12 +1,12 @@
 {
-  "versionName": "1.0.2",
-  "versionCode": 3,
+  "versionName": "1.0.3",
+  "versionCode": 4,
   "packageName": "com.formdakal.app",
   "minSdkVersion": 24,
-  "apkUrl": "https://github.com/emrefiliz369-beep/app_releases/releases/download/v1.0.2/IRONFIT-v1.0.2-vc3.apk",
-  "releaseUrl": "https://github.com/emrefiliz369-beep/app_releases/releases/tag/v1.0.2",
-  "releaseNotes": "IRONFIT 1.0.2 — Beslenme listesi modal hizalaması düzeltildi, galeriye gerçek ekran görüntüsü kaydı eklendi, açılışta anlık güncelleme denetimi ve yeni güncelleme görseli eklendi, İlerleme ekranı sadeleştirildi.",
-  "publishedAt": "2026-12-17T00:08:30Z",
-  "sha256": "de03348786cd7910d05060ea6f3181c38226e8ca192112077e28268a8d5b0a9c",
-  "apkSizeBytes": 6114486
+  "apkUrl": "https://github.com/emrefiliz369-beep/app_releases/releases/download/v1.0.3/IRONFIT-v1.0.3-vc4.apk",
+  "releaseUrl": "https://github.com/emrefiliz369-beep/app_releases/releases/tag/v1.0.3",
+  "releaseNotes": "IRONFIT 1.0.3 — Yeni güncelleme penceresi iki yanından kaslı kollar çıkan telefon tasarımıyla yenilendi ve kullanıcı deneyimi iyileştirildi.",
+  "publishedAt": "2026-12-17T00:28:34Z",
+  "sha256": "ea4a0143a4a735e5ba7533035c91da089e50134b0ebb9267676106696e372724",
+  "apkSizeBytes": 6906702
 }
