@@ -1,12 +1,12 @@
 {
-  "versionName": "1.0.4",
-  "versionCode": 5,
+  "versionName": "1.0.5",
+  "versionCode": 6,
   "packageName": "com.formdakal.app",
   "minSdkVersion": 24,
-  "apkUrl": "https://github.com/emrefiliz369-beep/app_releases/releases/download/v1.0.4/IRONFIT-v1.0.4-vc5.apk",
-  "releaseUrl": "https://github.com/emrefiliz369-beep/app_releases/releases/tag/v1.0.4",
-  "releaseNotes": "IRONFIT 1.0.4 — Uygulama arayüzü siyah-beyaz monokrom temaya geçirildi ve yeni güncelleme ekranı yenilendi.",
-  "publishedAt": "2026-12-17T02:56:27Z",
-  "sha256": "64fb3547d2a1ed0f15eeae993ae148925c69f4507aee870011d302a61c750c34",
-  "apkSizeBytes": 6966410
+  "apkUrl": "https://github.com/emrefiliz369-beep/app_releases/releases/download/v1.0.5/IRONFIT-v1.0.5-vc6.apk",
+  "releaseUrl": "https://github.com/emrefiliz369-beep/app_releases/releases/tag/v1.0.5",
+  "releaseNotes": "IRONFIT 1.0.5 — Ayarlara monokrom alarm özelliği eklendi ve güncelleme penceresi sadeleştirildi.",
+  "publishedAt": "2026-12-17T16:47:14Z",
+  "sha256": "c659e93ea910ac5cdb26657fe10bf9e9f4d8e809c0c8304bcbbebae8214033d8",
+  "apkSizeBytes": 6986258
 }
