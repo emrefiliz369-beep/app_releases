@@ -1,12 +1,12 @@
 {
-  "versionName": "1.0.1",
-  "versionCode": 2,
+  "versionName": "1.0.2",
+  "versionCode": 3,
   "packageName": "com.formdakal.app",
   "minSdkVersion": 24,
-  "apkUrl": "https://github.com/emrefiliz369-beep/app_releases/releases/download/v1.0.1/FormdaKal-v1.0.1-vc2.apk",
-  "releaseUrl": "https://github.com/emrefiliz369-beep/app_releases/releases/tag/v1.0.1",
-  "releaseNotes": "IRONFIT Android 1.0.1 — Uygulama adı IRONFIT olarak güncellendi ve ilk açılış ekran/güvenli alan hizalaması iyileştirildi.",
-  "publishedAt": "2026-12-17T00:04:59Z",
-  "sha256": "4bd8733eeb5496dc40689a9c431ae3cbcf32e3441bd5afc1db465f6a0f9b9b62",
-  "apkSizeBytes": 6110786
+  "apkUrl": "https://github.com/emrefiliz369-beep/app_releases/releases/download/v1.0.2/IRONFIT-v1.0.2-vc3.apk",
+  "releaseUrl": "https://github.com/emrefiliz369-beep/app_releases/releases/tag/v1.0.2",
+  "releaseNotes": "IRONFIT 1.0.2 — Beslenme listesi modal hizalaması düzeltildi, galeriye gerçek ekran görüntüsü kaydı eklendi, açılışta anlık güncelleme denetimi ve yeni güncelleme görseli eklendi, İlerleme ekranı sadeleştirildi.",
+  "publishedAt": "2026-12-17T00:08:30Z",
+  "sha256": "de03348786cd7910d05060ea6f3181c38226e8ca192112077e28268a8d5b0a9c",
+  "apkSizeBytes": 6114486
 }
