@@ -1,12 +1,12 @@
 {
-  "versionName": "1.0.5",
-  "versionCode": 6,
+  "versionName": "1.0.6",
+  "versionCode": 7,
   "packageName": "com.formdakal.app",
   "minSdkVersion": 24,
-  "apkUrl": "https://github.com/emrefiliz369-beep/app_releases/releases/download/v1.0.5/IRONFIT-v1.0.5-vc6.apk",
-  "releaseUrl": "https://github.com/emrefiliz369-beep/app_releases/releases/tag/v1.0.5",
-  "releaseNotes": "IRONFIT 1.0.5 — Ayarlara monokrom alarm özelliği eklendi ve güncelleme penceresi sadeleştirildi.",
-  "publishedAt": "2026-12-17T16:47:14Z",
-  "sha256": "c659e93ea910ac5cdb26657fe10bf9e9f4d8e809c0c8304bcbbebae8214033d8",
-  "apkSizeBytes": 6986258
+  "apkUrl": "https://github.com/emrefiliz369-beep/app_releases/releases/download/v1.0.6/IRONFIT-v1.0.6-vc7.apk",
+  "releaseUrl": "https://github.com/emrefiliz369-beep/app_releases/releases/tag/v1.0.6",
+  "releaseNotes": "IRONFIT 1.0.6 — Günlük motivasyon sözleri, antrenman alarmı öncesi yerel hatırlatmalar ve Ayarlar > Bildirimler bölümü eklendi.",
+  "publishedAt": "2026-12-30T11:23:41Z",
+  "sha256": "b42c19913e67faaac8c5ff7365c86e6ab1bc993807450fe79a6adde256da872b",
+  "apkSizeBytes": 7005726
 }
