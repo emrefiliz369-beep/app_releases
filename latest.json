@@ -1,12 +1,12 @@
 {
-  "versionName": "1.0.6",
-  "versionCode": 7,
+  "versionName": "1.0.7",
+  "versionCode": 8,
   "packageName": "com.formdakal.app",
   "minSdkVersion": 24,
-  "apkUrl": "https://github.com/emrefiliz369-beep/app_releases/releases/download/v1.0.6/IRONFIT-v1.0.6-vc7.apk",
-  "releaseUrl": "https://github.com/emrefiliz369-beep/app_releases/releases/tag/v1.0.6",
-  "releaseNotes": "IRONFIT 1.0.6 — Günlük motivasyon sözleri, antrenman alarmı öncesi yerel hatırlatmalar ve Ayarlar > Bildirimler bölümü eklendi.",
-  "publishedAt": "2026-12-30T11:23:41Z",
-  "sha256": "b42c19913e67faaac8c5ff7365c86e6ab1bc993807450fe79a6adde256da872b",
-  "apkSizeBytes": 7005726
+  "apkUrl": "https://github.com/emrefiliz369-beep/app_releases/releases/download/v1.0.7/AESTHETIC-v1.0.7-vc8.apk",
+  "releaseUrl": "https://github.com/emrefiliz369-beep/app_releases/releases/tag/v1.0.7",
+  "releaseNotes": "AESTHETIC 1.0.7 — Marka adı AESTHETIC olarak güncellendi, Ekipmanlarım ve Akıllı Evde Antrenman Planı eklendi ve İlerleme ekranındaki vücut karakterleri dinamik minimalist SVG tasarımla yenilendi.",
+  "publishedAt": "2026-12-31T14:58:14Z",
+  "sha256": "18dd4dc3678c120c230c71553010ea4658a7bdb5b6d77004dc0056b80153baaf",
+  "apkSizeBytes": 7456453
 }
